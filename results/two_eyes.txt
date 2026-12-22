@@ -1,0 +1,10 @@
+classes 1415
+distinct fingerprints A,B,both: 1054 457 1194
+A tables true implications contradicted 0 | false ones caught 0.9577
+B linear true implications contradicted 0 | false ones caught 0.8789
+both true implications contradicted 0 | false ones caught 0.9887
+both eyes see something: 1378
+all: n=1378 Gram r=0.605 (strength-matched shuffle mean 0.130 max 0.151); after removing syntax+strength r=0.443 (shuffle max 0.071)
+one law per B-fingerprint: n=434 Gram r=0.499 (strength-matched shuffle mean 0.034 max 0.051); after removing syntax+strength r=0.443 (shuffle max 0.041)
+order: A-says-yes 0.035; P(B yes|A yes) 0.571 vs P(B yes|A no) 0.114
+precision for truth: A 0.370 B 0.100 both 0.648 base 0.013

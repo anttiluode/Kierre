@@ -1,0 +1,24 @@
+Smooth random rings, winding chosen by hand
+smooth                 W=-3  trace(TS-ST)=+3.0000  |uv-1|=6e-16  1117 error 1e-15  2538 error 1.2e+00  defect formula off by 1e-15
+smooth                 W=-2  trace(TS-ST)=+2.0000  |uv-1|=3e-16  1117 error 1e-15  2538 error 1.0e+00  defect formula off by 3e-15
+smooth                 W=-1  trace(TS-ST)=+1.0000  |uv-1|=4e-16  1117 error 1e-15  2538 error 7.9e-01  defect formula off by 1e-15
+smooth                 W=+0  trace(TS-ST)=+0.0000  |uv-1|=2e-16  1117 error 1e-15  2538 error 1.8e-15  defect formula off by 2e-15
+smooth                 W=+1  trace(TS-ST)=-1.0000  |uv-1|=8e-16  1117 error 1e-15  2538 error 1.3e+00  defect formula off by 2e-15
+smooth                 W=+2  trace(TS-ST)=-2.0000  |uv-1|=4e-16  1117 error 1e-15  2538 error 5.2e-01  defect formula off by 1e-15
+smooth                 W=+3  trace(TS-ST)=-3.0000  |uv-1|=4e-16  1117 error 2e-15  2538 error 1.1e+00  defect formula off by 2e-15
+
+Rings frozen by Rajapinta's quench (64 spins, tau = 100, stopped while still uneven), winding chosen by nobody
+quench seed 0          W=-2  trace(TS-ST)=+2.0000  |uv-1|=1e-15  1117 error 2e-15  2538 error 5.3e-01  defect formula off by 2e-15  ripple 4.6 rad, largest step 0.77
+quench seed 1          W=+0  trace(TS-ST)=-0.0000  |uv-1|=8e-16  1117 error 2e-15  2538 error 2.3e-15  defect formula off by 2e-15  ripple 5.9 rad, largest step 0.71
+quench seed 2          W=+1  trace(TS-ST)=-1.0000  |uv-1|=2e-15  1117 error 2e-14  2538 error 3.3e+00  defect formula off by 9e-15  ripple 10.6 rad, largest step 0.93
+quench seed 3          W=+0  trace(TS-ST)=+0.0000  |uv-1|=8e-16  1117 error 2e-15  2538 error 2.1e-15  defect formula off by 2e-15  ripple 4.0 rad, largest step 0.35
+quench seed 4          W=-1  trace(TS-ST)=+1.0000  |uv-1|=7e-16  1117 error 2e-15  2538 error 9.0e-01  defect formula off by 3e-15  ripple 5.7 rad, largest step 0.71
+quench seed 5          W=+2  trace(TS-ST)=-2.0000  |uv-1|=1e-15  1117 error 1e-15  2538 error 1.7e+00  defect formula off by 1e-15  ripple 4.5 rad, largest step 0.68
+quench seed 6          W=-1  trace(TS-ST)=+1.0000  |uv-1|=8e-16  1117 error 2e-15  2538 error 1.2e+00  defect formula off by 2e-15  ripple 3.8 rad, largest step 0.65
+quench seed 7          W=+1  trace(TS-ST)=-1.0000  |uv-1|=8e-16  1117 error 1e-15  2538 error 1.1e+00  defect formula off by 1e-15  ripple 3.2 rad, largest step 0.43
+quench seed 8          W=+1  trace(TS-ST)=-1.0000  |uv-1|=7e-16  1117 error 1e-15  2538 error 1.4e+00  defect formula off by 2e-15  ripple 2.8 rad, largest step 0.38
+quench seed 9          W=+0  trace(TS-ST)=+0.0000  |uv-1|=4e-16  1117 error 2e-15  2538 error 1.7e-15  defect formula off by 1e-15  ripple 5.4 rad, largest step 0.61
+quench seed 10         W=+2  trace(TS-ST)=-2.0000  |uv-1|=4e-16  1117 error 2e-15  2538 error 1.5e+00  defect formula off by 1e-15  ripple 5.4 rad, largest step 0.55
+quench seed 11         W=-2  trace(TS-ST)=+2.0000  |uv-1|=7e-16  1117 error 3e-15  2538 error 1.2e+00  defect formula off by 2e-15  ripple 5.8 rad, largest step 0.73
+
+19 of 19 rings do what PROOF.md says
